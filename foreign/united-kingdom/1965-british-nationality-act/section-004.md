@@ -1,0 +1,4 @@
+# Section 4
+## Provision for stateless children of British subjects by virtue of section 1(1) of this Act.
+4.
+Sub-paragraph (1) of paragraph 3 of the Schedule to the British Nationality (No. 2) Act 1964 (which sub-paragraph provides that if a person satisfies the condition as to residence specified therein and has the qualifications mentioned in sub-paragraphs (2), (3) or (4) of that paragraph, he is qualified for registration as a citizen of the United Kingdom and Colonies under section 1 of that Act (acquisition by stateless person of citizenship by registration)) shall have effect as if the reference therein to the qualifications so mentioned included a reference to qualification by virtue of the following provision, that is to say, a person born after the commencement of this Act shall have the said qualifications if his mother was, at the time when he was born, a British subject by virtue of section 1(1) of this Act.
