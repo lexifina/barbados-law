@@ -607,6 +607,11 @@ VERSIONS = [  # (version, Act, author email, author date, message)
 
 
 def main():
+    if len(sys.argv) > 1 and sys.argv[1] == "uk":
+        # United Kingdom Acts named by the Constitution: see uk_acts.py.
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import uk_acts
+        sys.exit(uk_acts.main(sys.argv[2:]))
     ap = argparse.ArgumentParser()
     ap.add_argument("--src", required=True)
     ap.add_argument("--commit", action="store_true")
