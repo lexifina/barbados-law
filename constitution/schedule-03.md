@@ -1,13 +1,7 @@
-THIRD SCHEDULE
-Section
-41D(1).
-1981-24.
-2002-15.
-RULES RELATING TO THE CONSTITUENCIES
-1. The electorate shall, so far as practicable, be equal in all constituencies:
-Provided that the electorate in any constituency shall, so far as practicable,
-not exceed 115%, nor be less than 85%, of the total electorate divided by the
-number of constituencies.
-2002-15.
-2. Natural boundaries such as highways and rivers shall be used wherever
-possible.
+# THIRD SCHEDULE. Constituency Boundaries
+
+1. The number of persons entitled to vote in any one constituency shall, so far as practicable, be equal to the number so entitled in any other constituency.
+
+2. The number of persons entitled to vote in any one constituency shall, so far as practicable, be not more than 110 per cent, nor less than 90 per cent, of the total number of persons entitled to vote in Barbados, divided by the total number of the constituencies.
+
+3. Natural boundaries such as highways and rivers shall be used as far as possible.
