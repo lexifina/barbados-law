@@ -6,10 +6,11 @@ The Constitution of Barbados, the Schedule to the Barbados Independence Order 19
 (Chapter IV) and changed "Governor-General" to "President", "Her Majesty" to "the State" and "Crown"
 to "State" throughout. English is its only language.
 
-Version: as amended to the Constitution (Amendment) (No. 3) Act, 2021 (Act 2021-35), in force
-2021-12-29 (section 79(2)(d): agreements in lieu of prosecution).
+Version: as amended to the Constitution (Amendment) Act, 2025 (Act 2025-32), in force 2025-12-18
+(sections 45A to 45C: a Speaker elected from outside the House; section 53A: Ministers may attend
+either House; Third Schedule paragraph 2: constituencies within 80 to 120 per cent of the average).
 
-146 section files, `preamble.md` and 3 schedule files: `sec-NNN.md` (`sec-034a.md` for section 34A),
+150 section files, `preamble.md` and 3 schedule files: `sec-NNN.md` (`sec-034a.md` for section 34A),
 `schedule-NN.md`. Each starts with the section number and marginal note as printed (a year and
 number in brackets is the amending Act the marginal note cites); labels are written as printed:
 (1), (4A), (a), (i).
