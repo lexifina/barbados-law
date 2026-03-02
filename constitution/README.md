@@ -6,11 +6,13 @@ The Constitution of Barbados, the Schedule to the Barbados Independence Order 19
 (Chapter IV) and changed "Governor-General" to "President", "Her Majesty" to "the State" and "Crown"
 to "State" throughout. English is its only language.
 
-Version: as amended to the Constitution (Amendment) Act, 2025 (Act 2025-32), in force 2025-12-18
-(sections 45A to 45C: a Speaker elected from outside the House; section 53A: Ministers may attend
-either House; Third Schedule paragraph 2: constituencies within 80 to 120 per cent of the average).
+Version: as amended to the Constitution (Amendment) Act, 2026 (Act 2026-4), in force 2026-03-02
+(section 45(1)(h) and section 45D: a member who resigns from or is expelled by the party he was
+elected for, or crosses the floor, vacates his seat). The Statutes Online service of the Parliament
+of Barbados lists no later Act amending the Constitution as of 2026-12-09; the draft Constitution
+of Barbados Bill, 2024 of the Constitutional Reform Commission has not been enacted.
 
-150 section files, `preamble.md` and 3 schedule files: `sec-NNN.md` (`sec-034a.md` for section 34A),
+151 section files, `preamble.md` and 3 schedule files: `sec-NNN.md` (`sec-034a.md` for section 34A),
 `schedule-NN.md`. Each starts with the section number and marginal note as printed (a year and
 number in brackets is the amending Act the marginal note cites); labels are written as printed:
 (1), (4A), (a), (i).
@@ -57,8 +59,6 @@ number in brackets is the amending Act the marginal note cites); labels are writ
 
 Rebuilt with `tools/constitution/append.py`.
 
-This version is the current text with the later amendments taken out as the amending Acts word them.
-
 ## Where this text follows the official Act, not the Constitute edition
 
 The words below are as the amending Act prints them:
@@ -66,3 +66,4 @@ The words below are as the amending Act prints them:
 | File | Constitute edition | This text | Authority |
 |---|---|---|---|
 | schedule-01 | Oath of Allegiance | Oaths of Allegiance | Act 2021-22, First Schedule |
+| sec-045d | the member shall forthwith vacate his seat | the member shall forthwith after vacate his seat | Act 2026-4, s. 3 (as printed) |
