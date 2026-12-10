@@ -1,11 +1,9 @@
 """Check the transcriptions of United Kingdom instruments that legislation.gov.uk publishes only as page scans.
 
-Two such instruments named by the constitution are held (see each folder's README.md):
-  constitution/independence-order-1978/             Solomon Islands Independence Order 1978 (S.I. 1978/783), the Order
-                                                    whose Schedule is the Constitution: the Order's own sections 1-17.
-  foreign/united-kingdom/1965-british-nationality-act/  British Nationality Act 1965 (c. 34), named in ss. 20(3)(c), 24(2).
-Their text was transcribed from the official scans (legislation.gov.uk, The National Archives) and is checked here
-against a fresh OCR of those scans, word by word (letters and digits, lower case; added '#' heading lines skipped).
+The Constitution (section 8) names the British Nationality Act 1965, which legislation.gov.uk publishes only as a
+page scan; it is held in foreign/united-kingdom/1965-british-nationality-act/. Its text was transcribed from the
+official scan (legislation.gov.uk, The National Archives) and is checked here against a fresh OCR of that scan, word
+by word (letters and digits, lower case; added '#' heading lines skipped).
 The differences printed should be OCR misreadings only.
 
 Run from the repository root:
@@ -79,7 +77,7 @@ def main():
         a, b = s['pages'] or (1, n)
         text = []
         for i in range(a - 1, b):
-            w, rows = ocr_page(fh.name, i, 2.0 if name == 'order' else 3.0)
+            w, rows = ocr_page(fh.name, i, 3.0)
             text.append(body_words(rows, w, s['margin'], (i + 1) % 2 == 1))
         os.unlink(fh.name)
         tr = []
