@@ -77,5 +77,5 @@ if __name__ == '__main__':
      'decisions': ['Three Acts were chosen because their PDFs are born-digital (Acrobat Distiller): Computer Misuse Cap. 124B, Anti-Terrorism Cap. 158 and Bail Cap. 122A. The Constitution, Citizenship and Interpretation PDFs are scans with an incomplete OCR layer and were not used (no OCR).',
        'Sections are split by sequential section number; margin notes, footnotes, page headers and italic sub-headings are dropped; schedules, where present, stay at the end of the last section.',
        'Version date 2022-08-11 is the Last-Modified header of each PDF (the source gives no consolidation date in the text beyond the L.R.O. year).'],
-     'ai_use': ['Claude Code wrote the parser; it did not write or alter any legal text. 0 model calls at data-build time.']}
+     'ai_use': ['An AI model wrote the parser; it did not write or alter any legal text. 0 model calls at data-build time.']}
     (here / 'corpus.json').write_text(json.dumps(corpus, ensure_ascii=False, indent=1) + chr(10), encoding='utf8', newline=chr(10))
